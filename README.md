@@ -1,6 +1,6 @@
 # Online Food Delivery Platform — Database
 
-A PostgreSQL database for an online food delivery platform: customers order from restaurants, drivers deliver to the customer's chosen address, and each order is paid and can be reviewed.
+A Database for an online food delivery platform: customers order from restaurants, drivers deliver to the customer's chosen address, and each order is paid and can be reviewed.
 
 ## ER diagram
 
